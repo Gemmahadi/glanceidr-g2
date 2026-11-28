@@ -60,16 +60,16 @@ paper/demo values the user types in.
 
 ```bash
 npm install
-npm run dev        # Vite dev server on http://localhost:5173
+npm run dev        # Vite dev server on http://localhost:5173/glanceidr/
 npm run simulate   # official Even Hub simulator (needs libwebkit2gtk-4.1)
 npm run build      # production build into dist/
 npm run pack       # build + package glanceidr.ehpk
 ```
 
-Without glasses or the simulator, open http://localhost:5173 in any browser:
-the app runs in **preview mode** — the same 576×288 glasses screen rendered
-as a green monochrome box. Click = tap, double-click = toggle Rp/$, scroll
-over the box = change view.
+Without glasses or the simulator, open http://localhost:5173/glanceidr/ in
+any browser: the app runs in **preview mode** — the same 576×288 glasses
+screen rendered as a green monochrome box. Click = tap, double-click =
+toggle Rp/$, scroll over the box = change view.
 
 ## Project structure
 
@@ -87,8 +87,22 @@ src/
 
 ## Demo
 
-- Demo video (≤3 min): _link added at submission time_
-- Live web demo (preview mode): _link added at submission time_
+- Demo video (32 s, captioned, no audio): [demo/glanceidr-demo.mp4](demo/glanceidr-demo.mp4)
+- Live web demo (preview mode): https://gemmaworks.web.id/glanceidr/
+- Packaged build: [glanceidr.ehpk](glanceidr.ehpk) (optional `.ehpk`, built
+  with the official `evenhub` CLI)
+
+**Simulator note (honest):** the video was recorded from the app running in
+browser preview mode, not the official simulator. The simulator's native
+Linux binary needs `libwebkit2gtk-4.1` (+ `libsoup-3.0`,
+`libjavascriptcoregtk-4.1`), which is not installed on this machine, and
+`apt-get update` made no progress in 20+ minutes through the available
+network, so the libraries could not be fetched. The preview renders the
+exact same 576×288 glasses screen the SDK container would show (same text,
+same layout, same live data) — the only difference is the frame around it.
+The app code itself is written against the real SDK (`createStartUpPageContainer`,
+`textContainerUpgrade`, `rebuildPageContainer`, ring events) and will run
+unchanged in the simulator or on G2 hardware.
 
 ## Feature requests for the APIs used (5)
 

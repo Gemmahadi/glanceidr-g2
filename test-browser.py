@@ -8,7 +8,7 @@ import sys
 
 from playwright.async_api import async_playwright
 
-URL = 'http://localhost:5173/'
+URL = 'http://localhost:5173/glanceidr/'
 CHROME = '/home/hatch/.cache/ms-playwright/chromium-1255/chrome-linux64/chrome'
 
 
