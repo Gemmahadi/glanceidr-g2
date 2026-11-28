@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no" />
+    <title>GlanceIDR — Crypto at a Glance for G2</title>
+    <link rel="icon" href="data:," />
+    <style>
+      html, body {
+        margin: 0;
+        min-height: 100%;
+        background: #101410;
+        color: #d8ffd8;
+        font: 15px/1.5 -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+        touch-action: manipulation;
+        -webkit-text-size-adjust: 100%;
+        overscroll-behavior: none;
+      }
+      #app { max-width: 720px; margin: 0 auto; padding: 20px 16px 48px; }
+      h1 { font-size: 20px; margin: 0 0 4px; color: #7dff8a; }
+      .sub { color: #9db89d; font-size: 13px; margin: 0 0 16px; }
+      .g2frame {
+        background: #000;
+        border: 2px solid #2f6b35;
+        border-radius: 10px;
+        padding: 10px;
+        margin-bottom: 8px;
+      }
+      .g2screen {
+        width: 576px; max-width: 100%;
+        aspect-ratio: 2 / 1;
+        background: #001a00;
+        color: #39ff6a;
+        font-family: ui-monospace, Menlo, Consolas, monospace;
+        font-size: 15px;
+        line-height: 1.45;
+        white-space: pre-wrap;
+        overflow: hidden;
+        padding: 8px 10px;
+        box-sizing: border-box;
+        cursor: pointer;
+        text-shadow: 0 0 6px rgba(57, 255, 106, 0.55);
+      }
+      .hint { color: #9db89d; font-size: 12px; margin: 0 0 16px; }
+      .row { display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0; }
+      button {
+        background: #1d3a20; color: #a9f5b3; border: 1px solid #3a7d44;
+        border-radius: 8px; padding: 8px 14px; font-size: 14px; cursor: pointer;
+      }
+      button.active { background: #2f7d38; color: #fff; }
+      button.danger { background: #3a1d1d; border-color: #7d3a3a; color: #f5b3b3; }
+      .card {
+        background: #16211a; border: 1px solid #2f6b35; border-radius: 10px;
+        padding: 12px 14px; margin: 12px 0;
+      }
+      .card h2 { font-size: 15px; margin: 0 0 8px; color: #7dff8a; }
+      .card label { display: block; font-size: 13px; color: #b9d6b9; margin: 8px 0 2px; }
+      .card input, .card select {
+        width: 100%; box-sizing: border-box; padding: 8px; font-size: 15px;
+        background: #0c130c; color: #d8ffd8; border: 1px solid #3a7d44; border-radius: 6px;
+      }
+      .holdrow { display: grid; grid-template-columns: 64px 1fr auto; gap: 8px; align-items: center; margin: 6px 0; }
+      .holdrow span { font-weight: 600; }
+      .holdrow input { width: 100%; }
+      .alertline { display: flex; justify-content: space-between; gap: 8px; padding: 6px 0; border-top: 1px solid #24402a; font-size: 14px; }
+      .badge { font-size: 12px; padding: 2px 8px; border-radius: 20px; background: #2f7d38; color: #fff; white-space: nowrap; }
+      .badge.trig { background: #a33; }
+      .status { font-size: 13px; color: #9db89d; }
+      .status b { color: #d8ffd8; }
+      .footer { margin-top: 24px; font-size: 12px; color: #7d957d; }
+      .footer a { color: #7dff8a; }
+    </style>
+  </head>
+  <body>
+    <div id="app">Loading GlanceIDR…</div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
